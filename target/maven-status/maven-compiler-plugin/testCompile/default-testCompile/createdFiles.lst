@@ -1,0 +1,3 @@
+com/example/warehouse/WarehouseOptimisticLockingTest.class
+com/example/warehouse/WarehouseValidationTest.class
+com/example/warehouse/StoreEventObserverTest.class

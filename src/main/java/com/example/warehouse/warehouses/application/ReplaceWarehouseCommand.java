@@ -1,0 +1,13 @@
+package com.example.warehouse.warehouses.application;
+
+import jakarta.validation.constraints.Min;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
+
+public record ReplaceWarehouseCommand(
+        @NotBlank String location,
+        @Min(1) int capacity,
+        @Min(0) int stock,
+        @NotNull Long version
+) {
+}
